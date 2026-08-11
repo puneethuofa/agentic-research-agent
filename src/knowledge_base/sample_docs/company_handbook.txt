@@ -1,0 +1,10 @@
+Internal Research Standards Handbook (Sample)
+
+All competitive research memos produced by the Strategy team must include:
+1. A summary of the target company's core business model.
+2. At least two independent sources for any financial claim.
+3. A stated confidence level (High / Medium / Low) for each major claim.
+4. An explicit list of open questions that require follow-up.
+
+Research memos are reviewed by a human analyst before being shared externally.
+Automated or AI-assisted drafts must be clearly labeled as such in the header.

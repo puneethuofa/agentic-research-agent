@@ -1,0 +1,9 @@
+Prior Research Notes (Sample)
+
+Note (2025): Companies that publish detailed API documentation tend to see
+faster developer-tool adoption curves, since it lowers the evaluation cost
+for engineering teams.
+
+Note (2025): Enterprise SaaS churn is frequently underestimated by teams
+that measure logo churn instead of net revenue retention. Net revenue
+retention is the more reliable signal for durable growth.

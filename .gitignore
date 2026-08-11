@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+src/agent/rag/index/
+reports/*.md
+.pytest_cache/
+*.egg-info/
+.DS_Store

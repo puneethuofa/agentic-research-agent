@@ -1,0 +1,13 @@
+Internal Glossary (Sample)
+
+TAM: Total Addressable Market. The total revenue opportunity available if a
+product achieved 100% market share.
+
+SAM: Serviceable Addressable Market. The portion of the TAM targeted by a
+company's products within its geographic reach.
+
+Moat: A durable competitive advantage that protects a company's market
+position and profits from competitors over time.
+
+Churn: The rate at which customers stop doing business with a company over
+a given period.
